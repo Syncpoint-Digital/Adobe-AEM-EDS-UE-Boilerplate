@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/",
-    "/content/aem-boilerplate/configuration:/.helix/config.json",
-    "/content/aem-boilerplate/metadata:/metadata.json"
+    "/content/Adobe-AEM-EDS-UE-Boilerplate/:/",
+    "/content/Adobe-AEM-EDS-UE-Boilerplate/configuration:/.helix/config.json",
+    "/content/Adobe-AEM-EDS-UE-Boilerplate/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/Adobe-AEM-EDS-UE-Boilerplate/"
   ]
 }
