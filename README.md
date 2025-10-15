@@ -2,8 +2,9 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--Adobe-AEM-EDS-UE-Boilerplate--syncpoint-digital.aem.page/
+- 
+- Live: https://main--Adobe-AEM-EDS-UE-Boilerplate--syncpoint-digital.aem.live/
 
 ## Documentation
 
